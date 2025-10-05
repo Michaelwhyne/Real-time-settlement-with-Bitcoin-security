@@ -242,7 +242,6 @@
 )
 
 ;; Admin Functions
-
 (define-public (add-validator (validator principal))
   (begin
     (asserts! (is-contract-owner) err-owner-only)
