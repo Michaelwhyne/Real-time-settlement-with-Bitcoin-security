@@ -212,7 +212,6 @@
     (ok true)
   )
 )
-
 ;; Refund expired settlement
 (define-public (refund-settlement (settlement-id uint))
   (let
