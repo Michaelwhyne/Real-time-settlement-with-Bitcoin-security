@@ -111,7 +111,6 @@
     (ok new-balance)
   )
 )
-
 ;; Withdraw funds from the contract
 (define-public (withdraw (amount uint))
   (let
