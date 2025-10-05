@@ -132,7 +132,6 @@
     (ok (- current-balance amount))
   )
 )
-
 ;; Initiate a settlement
 (define-public (initiate-settlement 
   (receiver principal) 
