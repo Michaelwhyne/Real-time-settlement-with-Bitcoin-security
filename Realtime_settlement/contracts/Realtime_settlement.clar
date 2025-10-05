@@ -278,7 +278,6 @@
     (ok (var-get contract-paused))
   )
 )
-
 ;; Emergency withdrawal (owner only)
 (define-public (emergency-withdraw (amount uint))
   (begin
