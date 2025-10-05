@@ -180,7 +180,6 @@
     (ok current-nonce)
   )
 )
-
 ;; Complete settlement with Bitcoin proof
 (define-public (complete-settlement 
   (settlement-id uint)
