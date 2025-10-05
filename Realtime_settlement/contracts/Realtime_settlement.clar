@@ -90,7 +90,6 @@
 )
 
 ;; Public Functions
-
 ;; Deposit funds into the contract
 (define-public (deposit (amount uint))
   (let
